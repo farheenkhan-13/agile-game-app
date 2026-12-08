@@ -17,6 +17,7 @@
 | **Aarav** | Physics & Gameplay Developer | Implements car controls, speed, drift physics, and lap timing. |
 | **Zara** | UI & Garage Developer | Builds HUD speedometer, car selection garage, and track menus. |
 | **Rohan** | QA & Telemetry Tester | Tests lap timing accuracy, verifies Acceptance Criteria, and logs bugs. |
+| **Farheen** | Scrum Master | Facilitates sprints, maintains the Agile board, and resolves team blockers. |
 
 ## Tools & Technologies
 - **Version Control:** Git & GitHub (`main` + `feature/*` branching)
