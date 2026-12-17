@@ -1,0 +1,30 @@
+
+# Initialize repository
+git init
+
+# Check status
+git status
+
+# Stage code
+git add car_game.py
+
+# Commit changes
+git commit -m "Initial car game implementation"
+
+# Connect GitHub repository (if not already connected)
+git remote add origin YOUR_REPOSITORY_URL
+
+# Push code
+git push -u origin main
+
+# Pull latest changes
+git pull origin main
+
+# Create a feature branch
+git checkout -b feature/speed
+
+# Push feature branch
+git push -u origin feature/speed
+
+# View commit history
+git log --oneline
